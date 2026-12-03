@@ -133,8 +133,8 @@ streamlit run app.py
 
 ## Author
 
-**Your Name**
-GitHub: [@your-username](https://github.com/your-username)
+**RAJKUMARSEPAT**
+GitHub: [@RAJKUMARSEPAT](https://github.com/RAJKUMARSEPAT)
 
 ## License
 
